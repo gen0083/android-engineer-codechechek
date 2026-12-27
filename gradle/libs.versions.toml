@@ -59,7 +59,7 @@ koinLoggerSlf4j = { module = "io.insert-koin:koin-logger-slf4j", version.ref = "
 koinAnnotation = { module = "io.insert-koin:koin-annotations", version.ref = "koinAnnotation" }
 koinKspCompiler = { module = "io.insert-koin:koin-ksp-compiler", version.ref = "koinAnnotation" }
 # compose
-androidxComposeMaterial = { module = "androidx.compose.material3:material3", version = "1.2.1" }
+androidxComposeMaterial = { module = "androidx.compose.material3:material3", version = "1.5.0" }
 androidxComposeFoundation = { module = "androidx.compose.foundation:foundation", version = "1.6.8" }
 androidxComposeToolingPreview = { module = "androidx.compose.ui:ui-tooling-preview", version = "1.6.8" }
 androidxComposeTooling = { module = "androidx.compose.ui:ui-tooling", version = "1.6.8" }
